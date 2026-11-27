@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5c43">
+<meta name="description" content="১নং কেন্দুয়া ইউনিয়নের ফোনবুক, রক্তদাতা, নোটিশ ও ইউনিয়নের তথ্য">
+<meta property="og:title" content="১নং কেন্দুয়া ইউনিয়ন তথ্য সেবা">
+<title>১নং কেন্দুয়া ইউনিয়ন, জামালপুর সদর</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Noto+Serif+Bengali:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16312a;--mute:#5d726b;--bg:#eef5f1;--card:#fff;--line:#d6e4db;--green:#0f5c43;--leaf:#2f9e6b;--gold:#f0b429;--red:#c62828}
+@media(prefers-color-scheme:dark){:root{--ink:#e7f2ec;--mute:#9db5aa;--bg:#0d1a16;--card:#15251f;--line:#27413a;--green:#0b4733;--leaf:#4cc08a;--red:#ef6a6a}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 "Hind Siliguri",system-ui,sans-serif;background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--green) 10%,transparent) 1px,transparent 0) 0 0/22px 22px var(--bg);color:var(--ink);padding-bottom:96px}
+h1,h2,.serif{font-family:"Noto Serif Bengali",serif}
+.wrap{max-width:780px;margin:0 auto;padding:0 14px}
+svg{flex:none;vertical-align:middle}
+#splash{position:fixed;inset:0;z-index:50;background:linear-gradient(180deg,rgba(6,40,29,.65),rgba(6,40,29,.92)),url(union.jpg) center/cover #0f5c43;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:opacity .5s}
+#splash.out{opacity:0;pointer-events:none}#splash b{font-size:1.5rem}#splash small{opacity:.8}
+.ring{width:56px;height:56px;border-radius:50%;border:5px solid rgba(255,255,255,.25);border-top-color:var(--gold);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes sh{to{background-position:-200% 0}}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+.sk{background:linear-gradient(90deg,var(--line) 25%,color-mix(in srgb,var(--line) 35%,var(--card)) 50%,var(--line) 75%) 0 0/200% 100%;animation:sh 1.3s linear infinite;border-radius:10px}
+img.lz{opacity:0;transition:opacity .4s}img.lz.in{opacity:1}
+.hero{background:linear-gradient(180deg,rgba(6,40,29,.55),rgba(6,40,29,.1) 45%,rgba(6,40,29,.82)),url(union.jpg) center 60%/cover #0f5c43;color:#fff;padding:14px 14px 16px;min-height:228px;display:flex;border-bottom:4px solid var(--gold)}
+.hero>div{width:100%;max-width:780px;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between}
+.hd{display:flex;align-items:center;gap:11px;background:rgba(5,38,27,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:9px 10px 9px 9px}.hd>div{flex:1;min-width:0}.hd .bell{width:42px;height:42px}
+.hd h1{margin:0;font-size:1.2rem;line-height:1.3;font-weight:800}.hd small{display:block;color:#cfe9dc;font-size:.82rem;line-height:1.3}.emb{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#1f8a63,#0a4a35);border:2.5px solid var(--gold);box-shadow:0 0 0 2px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.4);color:#fff}.emb.sm{width:38px;height:38px;margin:0 auto 6px}
+.hb{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.hb p{margin:0;font-size:1.02rem;font-weight:500;max-width:20em;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+.pill{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:14px;padding:0 10px;font-size:.85rem}
+.bar{background:var(--green);color:#fff;padding:12px 16px;border-bottom:4px solid var(--gold);font-weight:600}
+.bar span{max-width:780px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}.bar .bell{width:38px;height:38px}.bt{display:flex;align-items:center;gap:8px;font-style:normal}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:46px}
+button{font:inherit}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.big{margin-top:14px;box-shadow:0 6px 18px rgba(0,0,0,.15);border:0;padding:14px 16px;font-size:1.05rem}
+label{display:block;font-weight:600;margin:14px 0 4px}h2{margin:22px 0 8px;font-size:1.2rem}h2::before{content:"";display:inline-block;width:5px;height:1.05em;border-radius:3px;background:linear-gradient(var(--gold),#e9a812);margin-right:8px;vertical-align:-.15em}
+/* 3D buttons */
+.k3,.btn{--c:#0f5c43;border:0;cursor:pointer;color:#fff;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 76%,#fff),var(--c));box-shadow:0 5px 0 color-mix(in srgb,var(--c) 58%,#000),0 9px 16px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .08s,box-shadow .08s}
+.k3:active,.btn:active{transform:translateY(4px);box-shadow:0 1px 0 color-mix(in srgb,var(--c) 58%,#000),0 3px 6px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn{border-radius:12px;padding:8px 16px;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;justify-content:center;margin-bottom:5px}
+.btn.red{--c:#c62828}.btn.gray{--c:#5d726b}.btn.full{width:100%;padding:13px;margin-top:16px;font-size:1.05rem}
+.grp{display:flex;align-items:center;gap:8px;margin:16px 2px 8px;font-weight:600;font-size:.9rem;color:var(--mute)}.grp::after{content:"";flex:1;height:1px;background:var(--line)}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tl{--c:#0f5c43;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 3px 9px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;color:var(--ink);font-weight:600;font-size:.84rem;line-height:1.2;text-align:center;margin-bottom:3px;box-shadow:0 3px 0 var(--line),0 8px 14px rgba(0,0,0,.06);transition:transform .08s,box-shadow .08s}
+.tl:active{transform:translateY(3px);box-shadow:0 0 0 var(--line)}
+.tl i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,color-mix(in srgb,var(--c) 68%,#fff),var(--c));box-shadow:0 3px 0 color-mix(in srgb,var(--c) 58%,#000),inset 0 1px 0 rgba(255,255,255,.4)}
+.tl small{font-weight:400;color:var(--mute);font-size:.72rem}
+.gl{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 4px rgba(0,0,0,.15)}
+.bb{display:block;border-radius:18px;padding:12px;margin:16px 0 8px;color:#fff;background:linear-gradient(135deg,#d93636,#a51d1d);box-shadow:0 5px 0 #7d1414,0 10px 18px rgba(165,29,29,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.bbh{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;color:#fff;text-align:left;cursor:pointer;padding:0 2px 10px}.bbh .gl{width:44px;height:44px}.bbh b{font:800 1.2rem "Noto Serif Bengali",serif;display:block;line-height:1.2}.bbh span span{font-size:.88rem;opacity:.95}.bbh>svg:last-child{margin-left:auto;opacity:.85}
+.gs{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}.gs button{border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:8px;padding:2px 0;font-weight:700;font-size:.78rem;line-height:1.5;cursor:pointer}.gs button:active{background:#fff;color:#a51d1d}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:3px 14px;cursor:pointer}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}.chip.r.on{background:var(--red);border-color:var(--red)}
+.seg{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 12px;scrollbar-width:none;max-width:780px;margin:0 auto}.seg::-webkit-scrollbar{display:none}.sg{flex:none;display:flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:12px;padding:5px 12px 5px 9px;font-size:.86rem;font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:0 2px 0 var(--line)}.sg.on{background:linear-gradient(180deg,#1f8a63,var(--green));color:#fff;border-color:var(--green);box-shadow:0 3px 0 #073a2a}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.item .in{flex:1;min-width:0}.item b{font-size:1.07rem;display:block}.item small{display:block;color:var(--mute);line-height:1.45}
+.ic,.bg{flex:none;width:54px;height:54px;display:grid;place-items:center;font-weight:700}
+.ic{border-radius:14px;background:color-mix(in srgb,var(--c) 16%,var(--card));color:var(--c)}
+.bg{border-radius:50%;background:var(--red);color:#fff;font-size:1.15rem;box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.avw{position:relative;flex:none;width:56px;height:56px}.av{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.gb{position:absolute;right:-6px;bottom:-4px;background:var(--red);color:#fff;border-radius:10px;font-size:.72rem;padding:0 6px;line-height:18px}
+.ok{color:var(--leaf)!important;font-weight:600}.wait{color:#b26a00!important}
+.call{flex:none;width:50px;height:50px;border-radius:50%;--c:#168a4a;display:grid;place-items:center;margin-bottom:5px}
+.note{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:6px 14px 14px 6px;padding:10px 14px;margin:10px 0}
+.note b{display:block}.note p{margin:2px 0;white-space:pre-line}.note small{color:var(--mute)}.note.new{border-left-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--card))}
+.empty{text-align:center;color:var(--mute);padding:28px 10px}
+.msg{background:#e0f3e8;color:#14502f;border-radius:10px;padding:12px;margin:14px 0}
+.demo{background:#fff4cc;color:#5a4500;border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-size:.9rem;margin:14px 0 0}
+.txt{white-space:pre-line}.pv{display:block;max-width:100%;max-height:160px;margin-top:8px;border-radius:10px}
+.ph{display:block;width:100%;max-height:260px;object-fit:cover;object-position:center 60%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:12px 0}.card img{width:100%;max-height:220px;object-fit:cover;display:block}.card div{padding:10px 14px 12px}
+.wd{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;overflow:hidden}
+.wd summary{list-style:none;display:flex;align-items:center;gap:10px;padding:10px 12px;cursor:pointer}.wd summary::-webkit-details-marker{display:none}
+.wd.off{display:flex;align-items:center;gap:10px;padding:10px 12px;opacity:.6}.no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700}
+.wb{padding:0 14px 14px}.wb p{margin:6px 0;white-space:pre-line}.wb img{width:100%;max-height:220px;object-fit:cover;border-radius:10px}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+.trend{display:flex;align-items:flex-end;gap:14px;height:140px;margin:10px 0 4px}.trend div{flex:1;background:var(--leaf);border-radius:8px 8px 0 0;text-align:center;color:#fff;font-weight:600;font-size:.82rem;padding-top:3px;min-height:30px}
+.lbl{display:flex;gap:14px}.lbl span{flex:1;text-align:center;color:var(--mute);font-size:.9rem}
+.meter{height:14px;border-radius:7px;background:var(--line);overflow:hidden;display:flex;margin:4px 0 2px}.meter i{display:block;height:100%}
+.leg{display:flex;justify-content:space-between;color:var(--mute);font-size:.92rem;gap:8px;flex-wrap:wrap}
+.req summary{list-style:none;border-radius:14px;padding:12px 16px;font-weight:600;display:flex;gap:8px;align-items:center;margin:14px 0 8px}.req summary::-webkit-details-marker{display:none}.req .rb{padding-bottom:6px}
+.bell{position:relative;flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(255,255,255,.16);color:#fff;cursor:pointer;display:grid;place-items:center}
+.badge{position:absolute;top:-5px;right:-5px;background:var(--red);color:#fff;border-radius:10px;font-size:.72rem;min-width:20px;padding:0 5px;line-height:20px;text-align:center}
+.tick{display:flex;align-items:center;width:calc(100% - 28px);max-width:752px;margin:12px auto 0;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:0 2px 0 var(--line),0 6px 14px rgba(0,0,0,.07)}
+.tag{flex:none;display:flex;align-items:center;gap:5px;background:linear-gradient(180deg,#f8c94a,#e9a812);color:#3b2a00;font-weight:700;font-size:.84rem;padding:4px 13px 4px 11px;z-index:1}
+.mq{flex:1;overflow:hidden;border:0;background:none;color:var(--ink);text-align:left;cursor:pointer;padding:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+.mqi{display:inline-block;white-space:nowrap;padding:4px 14px;font-size:.9rem}.mqi em{color:#e9a812;font-style:normal;margin:0 .8em;font-size:.7rem}
+.bd{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:19}
+.pn{position:fixed;top:12px;left:10px;right:10px;max-width:390px;margin-left:auto;max-height:80vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.4);padding:6px 12px 10px;z-index:20}
+.ph2{display:flex;justify-content:space-between;align-items:center;padding:6px 0}.ph2 button{border:0;background:var(--card);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:26px 14px 6px;user-select:none}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;align-items:flex-end;z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav>button:not(.bl){flex:1;border:0;background:none;padding:8px 2px 7px;color:var(--mute);cursor:pointer;font-size:.78rem;display:flex;flex-direction:column;align-items:center}
+nav>button.on{color:var(--leaf);font-weight:600;box-shadow:inset 0 3px 0 var(--leaf)}
+.bl{--c:#c62828;flex:none;width:76px;height:76px;border-radius:50%;margin:-32px 4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;white-space:nowrap;outline:5px solid var(--card)}
+@media(max-width:340px){.tiles{grid-template-columns:repeat(2,1fr)}.hd h1{font-size:1.05rem}}
+@media(prefers-reduced-motion:no-preference){.fade>*{animation:fi .35s both}.bell.has svg{transform-origin:50% 8%;animation:wig 2.2s ease-in-out infinite}.mqi{padding-left:100%;animation:mq 25s linear infinite}.mq:hover .mqi{animation-play-state:paused}}
+@keyframes mq{to{transform:translateX(-100%)}}@keyframes wig{0%,55%,100%{transform:rotate(0)}10%{transform:rotate(18deg)}20%{transform:rotate(-16deg)}30%{transform:rotate(12deg)}40%{transform:rotate(-8deg)}48%{transform:rotate(4deg)}}
+</style>
+</head>
+<body>
+<div id="splash"><div class="ring"></div><b class="serif">১নং কেন্দুয়া ইউনিয়ন পরিষদ</b><small>তথ্য সেবা লোড হচ্ছে…</small></div>
+<div id="app"></div>
+<nav id="nav"></nav>
+
+<script type="module">
+/* ===== ১) সেটিংস ===== */
+const FIREBASE_CONFIG={apiKey:"YOUR_API_KEY",authDomain:"YOUR_PROJECT.firebaseapp.com",projectId:"YOUR_PROJECT_ID",appId:"YOUR_APP_ID"};
+const DEMO=FIREBASE_CONFIG.apiKey.startsWith("YOUR"),DEMO_ADMIN_PASS="admin123";
+const LAT=24.93,LNG=89.94;            // আবহাওয়ার জন্য: নিজের এলাকার অক্ষাংশ/দ্রাঘিমাংশ
+const VOTER_LINK="https://services.nidw.gov.bd";
+const TICK_LABEL="বিজ্ঞপ্তি"; // চাইলে "নোটিশ" লিখুন
+const WARDS=[1,2,3,4,5,6,7,8,9],GROUPS=["A+","A-","B+","B-","O+","O-","AB+","AB-"];
+const bn=n=>Number(n).toLocaleString("bn-BD"),bnd=s=>String(s).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+const IC={
+home:'<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+drop:'<path d="M12 3c4 5 6 8 6 11a6 6 0 01-12 0c0-3 2-6 6-11z"/>',plus:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+bank:'<path d="M3 21h18M5 21V10m4 11V10m6 11V10m4 11V10M2 10l10-7 10 7z"/>',bell:'<path d="M6 9a6 6 0 1112 0c0 6 2 7 2 8H4c0-1 2-2 2-8zM10 20a2 2 0 004 0"/>',
+phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>',
+steth:'<path d="M6 3v6a4 4 0 008 0V3M10 13v2a5 5 0 0010 0v-1"/><circle cx="19" cy="12" r="2"/>',school:'<path d="M3 21h18M5 21V9l7-5 7 5v12M10 21v-5h4v5M12 11h.01"/>',
+siren:'<path d="M7 20v-6a5 5 0 0110 0v6M5 20h14M12 3v2M4.5 6.5L6 8M19.5 6.5L18 8"/>',pin:'<path d="M12 22s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
+users:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 010 7M18 14c2.5.6 4 2.5 4 5"/>',
+image:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-9 7"/>',vote:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/>',
+book:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',
+x:'<path d="M6 6l12 12M18 6L6 18"/>',mega:'<path d="M3 11v3l12 5V6L3 11zM15 9a3 3 0 010 6M6 14l1 5"/>',
+share:'<circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M8.2 11l6.6-3.8M8.2 13l6.6 3.8"/>',
+trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',edit:'<path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/>',map:'<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',chev:'<path d="M9 6l6 6-6 6"/>'};
+const ic=(n,s=24)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
+/* ক্যাটাগরি: [আইকন, নাম, রঙ, বিস্তারিত ঘরের নাম] */
+const CATS={person:["user","জনপ্রতিনিধি, গণ্যমান্য ও নাগরিক","#0f5c43","পদবি / পেশা"],doctor:["steth","ডাক্তার ও স্বাস্থ্য","#1d6fa5","বিশেষজ্ঞতা / চেম্বার"],donor:["drop","রক্তদাতা","#c62828",""],
+ place:["school","স্কুল, মসজিদ, প্রতিষ্ঠান","#8a6a10","ধরন (স্কুল, মসজিদ, মাদ্রাসা…)"],service:["siren","জরুরি সেবা ও দক্ষ কর্মী","#6b45a8","ধরন (অ্যাম্বুলেন্স, ইলেকট্রিশিয়ান, মিস্ত্রি…)"],notice:["mega","নোটিশ ও বার্তা","#b4540a",""]};
+const TL={person:["user","ব্যক্তি","#0f5c43"],doctor:["steth","ডাক্তার","#1d6fa5"],place:["school","প্রতিষ্ঠান","#8a6a10"],service:["siren","জরুরি সেবা","#6b45a8"],ward:["users","ওয়ার্ড","#0e7c86"],spot:["image","দর্শনীয় স্থান","#c2527a"],voter:["vote","ভোটার","#34568b"],kb:["book","তথ্য-ভান্ডার","#b4540a"]};
+const SUBS=[["union","ইউনিয়ন","bank"],["ward","ওয়ার্ড","users"],["spot","দর্শনীয় স্থান","image"],["kb","তথ্য-ভান্ডার","book"],["voter","ভোটার","vote"]];
+/* অ্যাডমিন যে বিষয়বস্তু নিয়ন্ত্রণ করবে. ফিল্ড: [নাম, লেবেল, ধরন] t=লেখা n=সংখ্যা p=ছবি w=ওয়ার্ড */
+const CT={about:{l:"ইউনিয়ন পরিচিতি",one:1,f:[["text","বিবরণ (ইতিহাস, ঐতিহ্য…)","t"],["photo","ছবি","p"]]},
+ ward:{l:"ওয়ার্ড",f:[["no","ওয়ার্ড নম্বর","w"],["member","মেম্বারের নাম"],["phone","মেম্বারের মোবাইল"],["villages","গ্রামসমূহ"],["vm","পুরুষ ভোটার","n"],["vf","নারী ভোটার","n"],["text","বিবরণ","t"],["photo","ছবি","p"]]},
+ spot:{l:"দর্শনীয় স্থান",f:[["name","স্থানের নাম"],["address","অবস্থান"],["text","বিবরণ","t"],["photo","ছবি","p"]]},
+ center:{l:"ভোটকেন্দ্র",f:[["name","কেন্দ্রের নাম"],["ward","ওয়ার্ড","w"],["address","ঠিকানা"],["vm","পুরুষ ভোটার","n"],["vf","নারী ভোটার","n"]]},
+ article:{l:"তথ্য-ভান্ডার",f:[["name","শিরোনাম"],["group","বিভাগ (যেমন: সরকারি সেবা, হাট-বাজার, যানবাহন)"],["text","বিবরণ","t"],["photo","ছবি","p"]]},
+ voternote:{l:"ভোটার তথ্য নোট",one:1,f:[["text","নোট (ভোটার তালিকা, নিবন্ধন কীভাবে…)","t"]]}};
+
+/* ===== ২) ডাটা লেয়ার ===== */
+const ago=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+const seed=[
+ {id:"1",cat:"person",name:"ডেমো চেয়ারম্যান",detail:"ইউপি চেয়ারম্যান",phone:"01700000001",ward:"",address:"ইউনিয়ন পরিষদ কার্যালয়"},
+ {id:"2",cat:"person",name:"Karim Uddin (ডেমো)",detail:"ইউপি সদস্য",phone:"01700000002",ward:"3",address:"পূর্ব পাড়া"},
+ {id:"3",cat:"doctor",name:"ডেমো ডাক্তার",detail:"মেডিসিন, বিকাল ৪টা–৮টা",phone:"01700000003",ward:"1",address:"কেন্দুয়া বাজার"},
+ {id:"4",cat:"donor",name:"করিম (ডেমো রক্তদাতা)",bloodGroup:"O+",phone:"01700000004",ward:"2",address:"পশ্চিম পাড়া",lastDonated:""},
+ {id:"5",cat:"donor",name:"Rahim (ডেমো রক্তদাতা)",bloodGroup:"B+",phone:"01700000005",ward:"5",address:"বাজার রোড",lastDonated:ago(30)},
+ {id:"6",cat:"place",name:"ডেমো কেন্দ্রীয় জামে মসজিদ",detail:"মসজিদ",phone:"",ward:"1",address:"কেন্দুয়া বাজার"},
+ {id:"7",cat:"service",name:"ডেমো ইলেকট্রিশিয়ান",detail:"ইলেকট্রিশিয়ান",phone:"01700000007",ward:"4",address:"মাঝের পাড়া"},
+ {id:"8",cat:"notice",name:"ডেমো নোটিশ: ইউনিয়ন সভা",body:"এটি নমুনা নোটিশ। অ্যাডমিন প্যানেল থেকে আসল নোটিশ দিন।",date:ago(1)},
+ {id:"10",cat:"notice",name:"বিনামূল্যে রক্তের গ্রুপ পরীক্ষা",body:"শুক্রবার সকাল ১০টা, ইউনিয়ন পরিষদ প্রাঙ্গণে (নমুনা)।",date:ago(2)},
+ {id:"11",cat:"notice",name:"জরুরি রক্ত দরকার O−",body:"সদর হাসপাতালে রোগীর জন্য (নমুনা বার্তা)।",date:ago(0)},
+ {id:"9",cat:"donor",name:"নতুন আবেদন (অপেক্ষমাণ)",bloodGroup:"A+",phone:"01700000009",ward:"6",address:"উত্তর পাড়া",lastDonated:"",pending:1}
+].map(e=>({status:e.pending?"pending":"approved",...e}));
+const cseed=[{id:"about",type:"about",text:"এটি নমুনা বিবরণ। অ্যাডমিন প্যানেল থেকে ইউনিয়নের ইতিহাস, ঐতিহ্য ও গুরুত্বপূর্ণ তথ্য লিখুন।"},
+ {id:"ward-1",type:"ward",no:"1",member:"ডেমো মেম্বার",phone:"01700000002",villages:"নমুনা গ্রাম ১, নমুনা গ্রাম ২",vm:"850",vf:"900",text:"নমুনা বিবরণ। এখানে ওয়ার্ডের পরিচিতি লিখুন।"},
+ {id:"spot-1",type:"spot",name:"নমুনা দর্শনীয় স্থান",address:"কেন্দুয়া ইউনিয়ন",text:"অ্যাডমিন প্যানেল থেকে আসল স্থান ও ছবি যোগ করুন।"},
+ {id:"center-1",type:"center",name:"ডেমো ভোটকেন্দ্র",ward:"1",vm:"850",vf:"900",address:"নমুনা ঠিকানা"},
+ {id:"article-1",type:"article",name:"নমুনা: জন্ম নিবন্ধন",group:"সরকারি সেবা",text:"নমুনা লেখা। কোন কাগজ লাগে, কার কাছে যেতে হয়, তা এখানে লিখুন।"}];
+let store;
+if(DEMO){
+ const g=(k,s)=>JSON.parse(localStorage.getItem(k)||"null")||(localStorage.setItem(k,JSON.stringify(s)),s),p=(k,d)=>localStorage.setItem(k,JSON.stringify(d));
+ store={async list(){return g("kd3e",seed)},async add(e,s="pending"){const d=g("kd3e",seed);d.push({...e,status:s,id:"d"+Date.now()+Math.random()});p("kd3e",d)},
+  async setStatus(id,s){p("kd3e",g("kd3e",seed).map(x=>x.id===id?{...x,status:s}:x))},async remove(id){p("kd3e",g("kd3e",seed).filter(x=>x.id!==id))},
+  async clist(){return g("kd3c",cseed)},async cset(id,d){p("kd3c",[...g("kd3c",cseed).filter(x=>x.id!==id),{...d,id}])},async cdel(id){p("kd3c",g("kd3c",cseed).filter(x=>x.id!==id))},
+  async login(e,pw){if(pw!==DEMO_ADMIN_PASS)throw 0},async logout(){}};
+}else{
+ const B="https://www.gstatic.com/firebasejs/10.12.2/";
+ const [{initializeApp},F,A]=await Promise.all([import(B+"firebase-app.js"),import(B+"firebase-firestore.js"),import(B+"firebase-auth.js")]);
+ const app=initializeApp(FIREBASE_CONFIG),db=F.getFirestore(app),auth=A.getAuth(app),col=F.collection(db,"entries"),cc=F.collection(db,"content");
+ store={async list(){const q=auth.currentUser?col:F.query(col,F.where("status","==","approved"));return(await F.getDocs(q)).docs.map(d=>({id:d.id,...d.data()}))},
+  async add(e,s="pending"){await F.addDoc(col,{...e,status:s,createdAt:F.serverTimestamp()})},async setStatus(id,s){await F.updateDoc(F.doc(db,"entries",id),{status:s})},async remove(id){await F.deleteDoc(F.doc(db,"entries",id))},
+  async clist(){return(await F.getDocs(cc)).docs.map(d=>({id:d.id,...d.data()}))},async cset(id,d){await F.setDoc(F.doc(db,"content",id),d)},async cdel(id){await F.deleteDoc(F.doc(db,"content",id))},
+  async login(e,pw){await A.signInWithEmailAndPassword(auth,e,pw)},async logout(){await A.signOut(auth)}};
+}
+
+/* ===== ৩) বাংলা/ইংরেজি সার্চ (Karim = করিম) ===== */
+const BM={"ক":"k","খ":"k","গ":"g","ঘ":"g","ঙ":"n","চ":"C","ছ":"C","জ":"j","ঝ":"j","ঞ":"n","ট":"t","ঠ":"t","ড":"d","ঢ":"d","ণ":"n","ত":"t","থ":"t","দ":"d","ধ":"d","ন":"n","প":"p","ফ":"p","ব":"b","ভ":"b","ম":"m","য":"j","র":"r","ল":"l","শ":"s","ষ":"s","স":"s","ৎ":"t","ং":"n"};
+const skel=s=>{let o="";for(const ch of String(s).toLowerCase())o+=BM[ch]??(/[\u0980-\u09FF]/.test(ch)?"":ch);
+ return o.replace(/ch/g,"C").replace(/([kgstdpbj])h/g,"$1").replace(/f/g,"p").replace(/v/g,"b").replace(/z/g,"j").replace(/[qc]/g,"k").replace(/x/g,"ks").replace(/[^a-zA-Z]/g,"").replace(/[aeiouyhw]/g,"").replace(/(.)\1+/g,"$1")};
+const score=(e,qs)=>{if(!qs.length)return 3;const ws=[e.name,e.address,e.detail,e.bloodGroup].join(" ").toLowerCase().split(/\s+/),sk=ws.map(skel);let m=3;
+ for(const q of qs){const l=q.toLowerCase(),k=skel(q),s=ws.some(w=>w.includes(l))?3:(k.length>=3?sk.some(w=>w.includes(k)):k.length===2&&sk.some(w=>w===k))?1:0;if(!s)return 0;m=Math.min(m,s)}return m};
+
+/* ===== ৪) অ্যাপ ===== */
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S={tab:"home",sub:"union",cat:"",q:"",bg:"",ward:"",admin:false,data:[],content:[],sent:false,bell:false,fresh:[],loading:true,edit:null,taps:0,wx:"",msg:""},TMP={};
+const days=d=>d?Math.floor((Date.now()-new Date(d))/864e5):999,fdate=d=>d?new Date(d).toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric"}):"";
+const approved=()=>S.data.filter(e=>e.status==="approved"),CL=t=>S.content.filter(x=>x.type===t),C=id=>S.content.find(x=>x.id===id);
+const img=(src,cls,alt="")=>`<img class="lz ${cls}" src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async" onload="this.classList.add('in')">`;
+const mask=p=>bnd(p.slice(0,3))+"•••••"+bnd(p.slice(-3));
+const skl=(n=4)=>Array(n).fill('<div class="item"><div class="sk" style="width:54px;height:54px;border-radius:14px"></div><div class="in"><div class="sk" style="height:16px;width:60%"></div><div class="sk" style="height:12px;width:40%;margin-top:8px"></div></div></div>').join("");
+const shrink=(f,max,q)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=i.width*k|0;c.height=i.height*k|0;c.getContext("2d").drawImage(i,0,0,c.width,c.height);ok(c.toDataURL("image/jpeg",q))};i.onerror=no;i.src=r.result};r.onerror=no;r.readAsDataURL(f)});
+
+function item(e){
+ const c=CATS[e.cat]||CATS.person,ok=days(e.lastDonated)>=90,loc=[e.ward?"ওয়ার্ড "+bn(e.ward):"",e.address].filter(Boolean).join(", ");
+ const badge=e.photo?`<div class="avw">${img(e.photo,"av",e.name)}${e.cat==="donor"?`<b class="gb">${esc(e.bloodGroup)}</b>`:""}</div>`:e.cat==="donor"?`<div class="bg">${esc(e.bloodGroup)}</div>`:`<div class="ic" style="--c:${c[2]}">${ic(c[0],26)}</div>`;
+ const sub=e.cat==="donor"?`<small class="${ok?"ok":"wait"}">${ok?"রক্ত দিতে পারবেন":"শেষ দান "+bn(days(e.lastDonated))+" দিন আগে"}</small>`:(e.detail?`<small>${esc(e.detail)}</small>`:"");
+ return `<div class="item">${badge}<div class="in"><b>${esc(e.name)}</b>${sub}${loc?`<small>${esc(loc)}</small>`:""}${e.phone?`<small>${mask(e.phone)}</small>`:""}</div>${e.phone?`<a class="k3 call" href="tel:${esc(e.phone)}" aria-label="${esc(e.name)} কে কল করুন">${ic("phone",24)}</a>`:""}</div>`;
+}
+const noteCard=e=>`<div class="note"><b>${esc(e.name)}</b><p>${esc(e.body)}</p><small>${fdate(e.date)}</small></div>`;
+function results(){
+ if(S.loading&&!S.data.length)return skl();
+ const qs=S.q.trim().split(/\s+/).filter(Boolean);
+ const a=approved().filter(e=>e.cat!=="notice"&&(!S.cat||e.cat===S.cat)&&(!S.bg||e.bloodGroup===S.bg)&&(!S.ward||String(e.ward)===S.ward)).map(e=>({e,s:score(e,qs)})).filter(x=>x.s).sort((x,y)=>y.s-x.s);
+ return (a.length?`<small style="color:var(--mute)">${bn(a.length)}টি ফলাফল</small>`:"")+(a.map(x=>item(x.e)).join("")||`<div class="empty">কিছু পাওয়া যায়নি। অন্য বানানে খুঁজুন বা "তথ্য দিন" থেকে নতুন তথ্য পাঠান।</div>`);
+}
+/* নোটিফিকেশন */
+const notes=()=>approved().filter(e=>e.cat==="notice").sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+const seenGet=()=>{try{return JSON.parse(localStorage.getItem("kd_seen")||"[]")}catch(e){return[]}};
+const bell=()=>{const n=notes().filter(e=>!seenGet().includes(e.id)).length;return `<button class="bell ${n?"has":""}" data-bell aria-label="নোটিফিকেশন${n?" ("+bn(n)+"টি নতুন)":""}">${ic("bell",26)}${n?`<b class="badge">${bn(n)}</b>`:""}</button>`};
+const ticker=()=>{const t=notes().slice(0,5).map(e=>esc(e.name)+(e.body?": "+esc(e.body.slice(0,60)):"")).join("<em>◆</em>")||"কেন্দুয়া ইউনিয়ন তথ্য সেবায় স্বাগতম";return `<div class="tick"><span class="tag">${ic("mega",15)} ${TICK_LABEL}</span><button class="mq" data-bell aria-label="সব নোটিফিকেশন দেখুন"><span class="mqi" style="animation-duration:${Math.max(18,t.length*.22|0)}s">${t}</span></button></div>`};
+const panel=()=>`<div class="bd" data-bell-close></div><div class="pn" role="dialog" aria-label="নোটিফিকেশন"><div class="ph2"><b class="serif">নোটিফিকেশন</b><button data-bell-close aria-label="বন্ধ করুন">${ic("x",18)}</button></div>${notes().map(e=>`<div class="note ${S.fresh.includes(e.id)?"new":""}"><b>${esc(e.name)}</b><p>${esc(e.body)}</p><small>${fdate(e.date)}</small></div>`).join("")||'<div class="empty">কোনো নোটিফিকেশন নেই।</div>'}</div>`;
+const bar=t=>`<div class="bar"><span class="serif"><em class="bt">${ic("bank",18)} ${t}</em>${bell()}</span></div>`;
+const footer=()=>`<footer id="foot"><span class="emb sm">${ic("bank",20)}</span><b class="serif" style="display:block;color:var(--ink)">১নং কেন্দুয়া ইউনিয়ন পরিষদ</b>© তথ্য সেবা, জামালপুর সদর<br>তথ্য অনুমোদনের পরই প্রকাশ হয়<br><button class="btn gray" style="margin-top:10px" data-share="site">${ic("share",16)} লিংক শেয়ার করুন</button></footer>`;
+const wardSel=()=>`<select id="ward" aria-label="ওয়ার্ড"><option value="">সব ওয়ার্ড</option>${WARDS.map(w=>`<option value="${w}" ${S.ward==String(w)?"selected":""}>ওয়ার্ড ${bn(w)}</option>`).join("")}</select>`;
+const tile=k=>{const [i,l,c]=TL[k],z=n=>n?bn(n)+"টি":"শীঘ্রই",n=CATS[k]?z(approved().filter(e=>e.cat===k).length):k==="ward"?"১–৯ নং":k==="voter"?z(CL("center").length)+(CL("center").length?" কেন্দ্র":""):z(CL(k==="kb"?"article":k).length);
+ return `<button class="tl" style="--c:${c}" data-go="${k}"><i>${ic(i,24)}</i>${l}<small>${n}</small></button>`};
+const bloodTools=()=>`<details class="req" ${S.msg?"open":""}><summary class="k3" style="--c:#a51d1d">${ic("mega",20)} জরুরি রক্ত চাই: বার্তা বানিয়ে শেয়ার করুন</summary><div class="rb"><label>রক্তের গ্রুপ</label><select id="rg">${GROUPS.map(g=>`<option>${g}</option>`).join("")}</select><label>হাসপাতাল / স্থান</label><input id="rp"><label>যোগাযোগের নম্বর</label><input id="rn" inputmode="numeric"><button class="btn red full" id="mkmsg">বার্তা তৈরি করুন</button>${S.msg?`<textarea id="mt" rows="6" readonly style="margin-top:12px">${esc(S.msg)}</textarea><div class="row2"><button class="btn full" data-share="native">${ic("share",18)} শেয়ার</button><button class="btn full" data-share="wa">WhatsApp</button></div>`:""}</div></details>`;
+
+/* ইউনিয়ন পরিচিতির সাব-পেজ */
+const wardCard=n=>{const w=C("ward-"+n),tot=w?(+w.vm||0)+(+w.vf||0):0;return w?`<details class="wd"><summary><span class="no">${bn(n)}</span><div><b>ওয়ার্ড ${bn(n)}</b><small style="display:block;color:var(--mute)">${esc(w.member||"")}</small></div></summary><div class="wb">${w.photo?img(w.photo,"","ওয়ার্ড "+n):""}${w.villages?`<p><b>গ্রাম:</b> ${esc(w.villages)}</p>`:""}${tot?`<p><b>ভোটার:</b> পুরুষ ${bn(+w.vm||0)}, নারী ${bn(+w.vf||0)}, মোট ${bn(tot)}</p>`:""}${w.text?`<p>${esc(w.text)}</p>`:""}${w.phone?`<a class="btn" href="tel:${esc(w.phone)}">${ic("phone",18)} ${esc(w.member||"মেম্বার")} কে কল</a>`:""}</div></details>`:`<div class="wd off"><span class="no">${bn(n)}</span><div><b>ওয়ার্ড ${bn(n)}</b><small style="display:block">তথ্য শীঘ্রই যোগ হবে</small></div></div>`};
+const meter=(a,b,c1,c2)=>`<div class="meter"><i style="width:${a/(a+b)*100}%;background:${c1}"></i><i style="width:${b/(a+b)*100}%;background:${c2}"></i></div>`;
+function aboutView(){
+ const k=S.sub,ab=C("about");let h="";
+ if(k==="union"){const tr=[["১৯৯১",25341],["২০০১",32960],["২০১১",35371],["২০২২",39903]];
+  h=`${ab?.photo?img(ab.photo,"ph","ইউনিয়ন"):`<img class="ph" src="union.jpg" alt="ইউনিয়ন পরিষদ ভবন" onerror="this.remove()">`}<div class="wrap"><h2>১নং কেন্দুয়া ইউনিয়ন</h2><p>জামালপুর সদর উপজেলা, ময়মনসিংহ বিভাগ।</p><p class="txt">${ab?.text?esc(ab.text):"ইউনিয়নের পরিচিতি শীঘ্রই যোগ হবে।"}</p>
+  <h2>জনসংখ্যা: ${bn(39903)} জন (২০২২)</h2><div class="trend">${tr.map(([y,v])=>`<div style="height:${v/39903*100}%">${bn(v)}</div>`).join("")}</div><div class="lbl">${tr.map(([y])=>`<span>${y}</span>`).join("")}</div>
+  <h2>নারী ও পুরুষ</h2>${meter(19329,20574,"#1d6fa5","#c2527a")}<div class="leg"><span>পুরুষ ${bn(19329)}</span><span>নারী ${bn(20574)}</span></div>
+  <h2>গ্রাম ও শহর এলাকা</h2>${meter(30825,9078,"#2f9e6b","#8a6a10")}<div class="leg"><span>গ্রামীণ ${bn(30825)}</span><span>শহর ${bn(9078)}</span></div>
+  <p style="color:var(--mute);font-size:.88rem;margin-top:20px">সূত্র: আদমশুমারি ২০২২ (বাংলাদেশ পরিসংখ্যান ব্যুরো)।</p></div>`;}
+ else if(k==="ward")h=`<div class="wrap">${WARDS.map(wardCard).join("")}</div>`;
+ else if(k==="spot"){const L=CL("spot");h=`<div class="wrap">${L.map(x=>`<div class="card">${x.photo?img(x.photo,"",x.name):""}<div><b class="serif">${esc(x.name)}</b>${x.address?`<small style="display:block;color:var(--mute)">${esc(x.address)}</small>`:""}<p class="txt">${esc(x.text||"")}</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.name+" "+(x.address||"কেন্দুয়া জামালপুর"))}">${ic("map",18)} ম্যাপে দেখুন</a></div></div>`).join("")||'<div class="empty">দর্শনীয় স্থানের তথ্য শীঘ্রই যোগ হবে।</div>'}</div>`}
+ else if(k==="voter"){const W=CL("ward"),m=W.reduce((s,w)=>s+(+w.vm||0),0),f=W.reduce((s,w)=>s+(+w.vf||0),0),vn=C("voternote");
+  h=`<div class="wrap"><h2>ওয়ার্ডভিত্তিক ভোটার সংখ্যা</h2>${m+f?`<table><tr><th>ওয়ার্ড</th><th>পুরুষ</th><th>নারী</th><th>মোট</th></tr>${W.sort((a,b)=>a.no-b.no).map(w=>`<tr><td>${bn(w.no)}</td><td>${bn(+w.vm||0)}</td><td>${bn(+w.vf||0)}</td><td>${bn((+w.vm||0)+(+w.vf||0))}</td></tr>`).join("")}<tr><th>মোট</th><th>${bn(m)}</th><th>${bn(f)}</th><th>${bn(m+f)}</th></tr></table>`:'<div class="empty">ভোটার সংখ্যা শীঘ্রই যোগ হবে।</div>'}
+  <h2>ভোটকেন্দ্র</h2>${CL("center").map(x=>`<div class="item"><div class="ic" style="--c:#34568b">${ic("vote",26)}</div><div class="in"><b>${esc(x.name)}</b><small>${x.ward?"ওয়ার্ড "+bn(x.ward)+", ":""}${esc(x.address||"")}</small><small>ভোটার ${bn((+x.vm||0)+(+x.vf||0))}</small></div></div>`).join("")||'<div class="empty">ভোটকেন্দ্রের তালিকা শীঘ্রই যোগ হবে।</div>'}
+  ${vn?.text?`<h2>জানা দরকার</h2><p class="txt">${esc(vn.text)}</p>`:""}<a class="btn full" target="_blank" rel="noopener" href="${VOTER_LINK}">${ic("vote",20)} জাতীয় পরিচয়পত্র ও ভোটার সেবা (NID)</a></div>`}
+ else{const L=CL("article"),g=[...new Set(L.map(x=>x.group||"অন্যান্য"))];h=`<div class="wrap">${g.map(n=>`<h2>${esc(n)}</h2>${L.filter(x=>(x.group||"অন্যান্য")===n).map(x=>`<details class="wd"><summary><div class="no">${ic("book",18)}</div><b>${esc(x.name)}</b></summary><div class="wb">${x.photo?img(x.photo,"",x.name):""}<p>${esc(x.text||"")}</p></div></details>`).join("")}`).join("")||'<div class="empty">তথ্য-ভান্ডার শীঘ্রই সাজানো হবে।</div>'}</div>`}
+ return `${bar("ইউনিয়ন পরিচিতি")}<div class="seg">${SUBS.map(([a,b,i])=>`<button class="sg ${S.sub===a?"on":""}" data-sub="${a}">${ic(i,16)}${b}</button>`).join("")}</div>${h}`;
+}
+
+/* ফর্ম ও অ্যাডমিন */
+const fld=([k,l,t],v="")=>`<label>${l}</label>`+(t==="t"?`<textarea data-f="${k}" rows="5">${esc(v)}</textarea>`:t==="p"?`<input type="file" accept="image/*" data-photo="${k}" data-max="900">${v?`<img class="pv" src="${v}" alt="">`:""}`:t==="w"?`<select data-f="${k}">${WARDS.map(w=>`<option value="${w}" ${v==w?"selected":""}>ওয়ার্ড ${bn(w)}</option>`).join("")}</select>`:`<input data-f="${k}" ${t==="n"?'inputmode="numeric"':""} value="${esc(v)}">`);
+function adminView(){
+ if(!S.admin)return `${bar("অ্যাডমিন লগইন")}<div class="wrap">${DEMO?"":'<label>ইমেইল</label><input id="em" type="email" autocomplete="username">'}<label>পাসওয়ার্ড</label><input id="pw" type="password" autocomplete="current-password"><p id="err" style="color:var(--red)"></p><button class="btn full" id="login">লগইন</button></div>`;
+ if(S.edit){const {type,old}=S.edit;return `${bar(CT[type].l)}<div class="wrap">${CT[type].f.map(f=>fld(f,old[f[0]])).join("")}<p id="err" style="color:var(--red)"></p><button class="btn full" id="csave">সংরক্ষণ করুন</button><button class="btn gray full" id="ccancel">বাতিল</button></div>`}
+ const pen=S.data.filter(e=>e.status==="pending"),ap=approved();
+ const one=t=>`<div class="item"><div class="in"><b>${CT[t].l}</b><small>${C(t)?"তথ্য আছে":"এখনও লেখা হয়নি"}</small></div><button class="btn" data-ed="${t}|${t}">${ic("edit",16)} সম্পাদনা</button></div>`;
+ const list=t=>`<div style="display:flex;justify-content:space-between;align-items:center"><h2>${CT[t].l}</h2><button class="btn" data-new="${t}">${ic("plus",16)} নতুন</button></div>`+CL(t).map(x=>`<div class="item"><div class="in"><b>${esc(x.name||"")}</b><small>${esc(x.group||x.address||"")}</small></div><button class="btn" data-ed="${t}|${x.id}" aria-label="সম্পাদনা">${ic("edit",16)}</button><button class="btn red" data-cdel="${x.id}" aria-label="মুছুন">${ic("trash",16)}</button></div>`).join("");
+ return `${bar("অ্যাডমিন প্যানেল")}<div class="wrap"><h2>অনুমোদনের অপেক্ষায় (${bn(pen.length)})</h2>${pen.map(e=>`<div class="item"><div class="in"><b>${esc(e.name)}</b><small>${CATS[e.cat]?.[1]||""} ${esc(e.bloodGroup||e.detail||"")}</small><small>${esc(e.phone||"")}, ${esc(e.address||"")}</small></div><div><button class="btn" data-ok="${e.id}">অনুমোদন</button><button class="btn red" data-del="${e.id}">বাতিল</button></div></div>`).join("")||'<div class="empty">নতুন আবেদন নেই।</div>'}
+ <h2>ইউনিয়নের পাতা নিয়ন্ত্রণ</h2>${one("about")}${one("voternote")}<h2>ওয়ার্ড</h2>${WARDS.map(n=>`<div class="item"><div class="no">${bn(n)}</div><div class="in"><b>ওয়ার্ড ${bn(n)}</b><small>${C("ward-"+n)?"তথ্য আছে":"খালি"}</small></div><button class="btn" data-ed="ward|ward-${n}">${ic("edit",16)}</button></div>`).join("")}
+ ${list("spot")}${list("center")}${list("article")}
+ <h2>নোটিশ ও নতুন তথ্য</h2><button class="btn full" data-tab="add">${ic("plus",18)} নোটিশ / ব্যক্তি / রক্তদাতা যোগ করুন</button>
+ <h2>একসাথে অনেক তথ্য যোগ</h2><small style="color:var(--mute)">প্রতি লাইনে: ধরন,নাম,মোবাইল,গ্রাম,ওয়ার্ড,বিস্তারিত (রক্তদাতার ক্ষেত্রে রক্তের গ্রুপ)। ধরন: person, doctor, donor, place, service</small>
+ <textarea id="csv" rows="4" placeholder="doctor,ডা. রহিম,01711111111,কেন্দুয়া বাজার,1,মেডিসিন"></textarea><button class="btn full" id="imp">যোগ করুন</button>
+ <h2>প্রকাশিত তথ্য (${bn(ap.length)})</h2>${ap.map(e=>`<div class="item"><div class="in"><b>${esc(e.name)}</b><small>${CATS[e.cat]?.[1]||""}</small></div><button class="btn red" data-del="${e.id}" aria-label="মুছুন">${ic("trash",16)}</button></div>`).join("")}
+ <button class="btn gray full" id="logout">লগআউট</button></div>`;
+}
+function dx(){const t=$("#type").value;$("#pf").style.display=t==="notice"?"none":"";
+ $("#dx").innerHTML=t==="donor"?`<label>রক্তের গ্রুপ</label><select id="bgp">${GROUPS.map(g=>`<option>${g}</option>`).join("")}</select><label>সর্বশেষ রক্ত দেওয়ার তারিখ (না থাকলে খালি)</label><input id="ld" type="date">`:t==="notice"?`<label>বিস্তারিত</label><textarea id="body" rows="4"></textarea>`:`<label>${CATS[t][3]}</label><input id="des">`}
+
+function view(){
+ const ap=approved();
+ if(S.tab==="home"){
+  return `<header class="hero"><div><div class="hd"><span class="emb">${ic("bank",24)}</span><div><h1>১নং কেন্দুয়া ইউনিয়ন পরিষদ</h1><small>জামালপুর সদর উপজেলা, জামালপুর</small></div>${bell()}</div><div class="hb"><p>প্রয়োজনের সময় সঠিক মানুষের নম্বর হাতের কাছে</p><span class="pill" id="wx" ${S.wx?"":"hidden"}>${esc(S.wx)}</span></div></div></header>${ticker()}
+  <div class="wrap"><input id="gq" class="big" type="search" placeholder="নাম লিখে খুঁজুন (বাংলা বা English)" autocomplete="off">
+  ${DEMO?'<div class="demo">ডেমো মোড: সব তথ্য নমুনা। অ্যাডমিন: নিচে পেজের শেষে লেখাটিতে ৫ বার চাপুন, পাসওয়ার্ড <b>admin123</b></div>':""}
+  <div class="bb"><button class="bbh" data-tab="blood"><span class="gl">${ic("drop",24)}</span><span><b>রক্তদাতা</b><span>জরুরি রক্ত লাগলে গ্রুপ বেছে নিন</span></span>${ic("chev",22)}</button><div class="gs">${GROUPS.map(g=>`<button data-bgo="${g}" aria-label="${g} রক্তদাতা">${g}</button>`).join("")}</div></div>
+  <h2>যা খুঁজতে পারবেন</h2><div class="grp">ফোনবুক</div><div class="tiles">${["person","doctor","place","service"].map(tile).join("")}</div><div class="grp">ইউনিয়নের তথ্য</div><div class="tiles">${["ward","spot","voter","kb"].map(tile).join("")}</div>
+  <h2>জরুরি নম্বর</h2><div class="item"><div class="ic" style="--c:#c62828">${ic("siren",26)}</div><div class="in"><b>জাতীয় জরুরি সেবা ৯৯৯</b><small>পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স</small></div><a class="k3 call" style="--c:#c62828" href="tel:999" aria-label="৯৯৯ এ কল">${ic("phone",24)}</a></div>
+  <div class="item"><div class="ic" style="--c:#1d6fa5">${ic("steth",26)}</div><div class="in"><b>স্বাস্থ্য বাতায়ন ১৬২৬৩</b><small>ডাক্তারের পরামর্শ</small></div><a class="k3 call" href="tel:16263" aria-label="১৬২৬৩ এ কল">${ic("phone",24)}</a></div></div>`;}
+ if(S.tab==="blood"||S.tab==="list"){const bl=S.tab==="blood";
+  return `${bar(bl?"রক্তদাতা":"খুঁজুন")}<div class="wrap">${bl?bloodTools():""}<div style="margin-top:14px"><input id="q" type="search" placeholder="নাম লিখে খুঁজুন (Karim / করিম)" value="${esc(S.q)}" autocomplete="off"></div>
+  <div class="chips">${bl?GROUPS.map(g=>`<button class="chip r ${S.bg===g?"on":""}" data-bg="${g}">${g}</button>`).join(""):`<button class="chip ${S.cat?"":"on"}" data-go="">সব</button>`+Object.keys(CATS).filter(k=>k!=="notice").map(k=>`<button class="chip ${S.cat===k?"on":""}" data-go="${k}">${CATS[k][1].split(",")[0]}</button>`).join("")}</div>${wardSel()}<div id="res">${results()}</div></div>`;}
+ if(S.tab==="add")return `${bar(S.admin?"সরাসরি তথ্য যোগ (অ্যাডমিন)":"নতুন তথ্য পাঠান")}<div class="wrap">`+(S.sent?`<div class="msg">ধন্যবাদ! তথ্য জমা হয়েছে।${S.admin?"":" অ্যাডমিন যাচাই করে অনুমোদন দিলে অ্যাপে দেখা যাবে।"}</div><button class="btn full" id="again">আরেকটি তথ্য দিন</button></div>`:
+  `<form id="f" novalidate><label>ধরন</label><select id="type">${Object.keys(CATS).map(k=>`<option value="${k}" ${S.cat===k?"selected":""}>${CATS[k][1]}</option>`).join("")}</select>
+  <label>নাম / শিরোনাম</label><input id="name"><div id="pf"><label>মোবাইল নম্বর</label><input id="phone" inputmode="numeric" placeholder="01XXXXXXXXX"><small style="color:var(--mute)">অ্যাপে নম্বরের মাঝের অংশ লুকানো থাকবে। কল আইকন চাপলে সরাসরি কল যাবে।</small>
+  <div class="row2"><div><label>ওয়ার্ড</label><select id="fw"><option value="">বাছুন</option>${WARDS.map(w=>`<option value="${w}">${bn(w)}</option>`).join("")}</select></div><div><label>গ্রাম / পাড়া</label><input id="address"></div></div>
+  <label>ছবি (ঐচ্ছিক)</label><input type="file" accept="image/*" data-photo="photo" data-max="320"></div><div id="dx"></div>
+  <p id="err" style="color:var(--red)"></p><button class="btn full" type="submit">${S.admin?"যোগ করুন":"তথ্য জমা দিন"}</button></form></div>`);
+ if(S.tab==="about")return aboutView();
+ return adminView();
+}
+function render(keep,anim){
+ $("#nav").innerHTML=[["home","home","হোম"],["list","search","খুঁজুন"],["blood"],["add","plus","তথ্য দিন"],["about","bank","পরিচিতি"],...(S.admin?[["admin","lock","অ্যাডমিন"]]:[])].map(([k,i,l])=>k==="blood"?`<button class="k3 bl" data-tab="blood" aria-label="রক্তদাতা">${ic("drop",26)}রক্তদাতা</button>`:`<button data-tab="${k}" class="${S.tab===k?"on":""}">${ic(i,24)}${l}</button>`).join("");
+ const a=$("#app");a.innerHTML=view()+(S.tab==="admin"?"":footer())+(S.bell?panel():"");
+ if(anim){a.classList.remove("fade");void a.offsetWidth;a.classList.add("fade")}
+ if(S.tab==="add"&&!S.sent)dx();if(!keep)window.scrollTo(0,0);
+}
+async function reload(){try{[S.data,S.content]=await Promise.all([store.list(),store.clist()]);try{localStorage.setItem("kd_cache",JSON.stringify([S.data,S.content]))}catch(e){}}catch(e){}S.loading=false;render(true)}
+
+document.addEventListener("click",async ev=>{
+ const t=ev.target.closest("[data-bgo],[data-bell],[data-bell-close],[data-tab],[data-go],[data-sub],[data-bg],[data-ok],[data-del],[data-ed],[data-new],[data-cdel],[data-share],#again,#login,#logout,#imp,#csave,#ccancel,#mkmsg,#foot");if(!t)return;
+ const d=t.dataset,go=(tab,cat="")=>{S.tab=tab;S.cat=cat;S.q="";S.bg="";S.ward="";S.sent=false;S.edit=null;S.bell=false;TMP={};render(false,true)};
+ if("bgo" in d){ev.stopPropagation();S.tab="blood";S.cat="donor";S.q="";S.ward="";S.bg=d.bgo;return render(false,true)}
+ if("bell" in d){const ids=notes().map(e=>e.id);S.fresh=ids.filter(i=>!seenGet().includes(i));try{localStorage.setItem("kd_seen",JSON.stringify(ids))}catch(e){}S.bell=true;return render(true)}
+ if("bellClose" in d){S.bell=false;return render(true)}
+ if(d.tab)return go(d.tab,d.tab==="blood"?"donor":"");
+ if("go" in d){if(d.go==="donor")return go("blood","donor");if(CATS[d.go]||d.go==="")return go("list",d.go);S.sub=d.go;return go("about")}
+ if(d.sub){S.sub=d.sub;return render(false,true)}
+ if(d.bg){S.bg=S.bg===d.bg?"":d.bg;return render(true)}
+ if(t.id==="again"){S.sent=false;return render()}
+ if(t.id==="foot"&&!ev.target.closest("button")){if(++S.taps>=5){S.taps=0;return go("admin")}return}
+ if(d.share){const url=location.href.split("#")[0],txt=d.share==="site"?"১নং কেন্দুয়া ইউনিয়ন তথ্য সেবা: "+url:S.msg;
+  if(d.share==="wa")return window.open("https://wa.me/?text="+encodeURIComponent(txt));
+  try{if(navigator.share)await navigator.share({text:txt});else{await navigator.clipboard.writeText(txt);alert("কপি হয়েছে")}}catch(e){}return}
+ if(t.id==="mkmsg"){const v=i=>$("#"+i).value.trim();S.msg=`জরুরি রক্ত প্রয়োজন!\nগ্রুপ: ${v("rg")}\nস্থান: ${v("rp")}\nযোগাযোগ: ${v("rn")}\n১নং কেন্দুয়া ইউনিয়ন তথ্য সেবা: ${location.href.split("#")[0]}`;return render(true)}
+ if(d.ed){const [type,id]=d.ed.split("|");S.edit={type,id,old:C(id)||(type==="ward"?{no:id.split("-")[1]}:{})};TMP={};return render(false,true)}
+ if(d.new){S.edit={type:d.new,id:null,old:{}};TMP={};return render(false,true)}
+ if(t.id==="ccancel"){S.edit=null;return render(false,true)}
+ try{
+  if(d.ok){await store.setStatus(d.ok,"approved");await reload()}
+  else if(d.del){if(confirm("নিশ্চিত?")){await store.remove(d.del);await reload()}}
+  else if(d.cdel){if(confirm("নিশ্চিত?")){await store.cdel(d.cdel);await reload()}}
+  else if(t.id==="login"){await store.login($("#em")?.value.trim(),$("#pw").value);S.admin=true;await reload()}
+  else if(t.id==="logout"){await store.logout();S.admin=false;try{localStorage.removeItem("kd_cache")}catch(e){}S.tab="home";await reload()}
+  else if(t.id==="csave"){const {type,id,old}=S.edit,cfg=CT[type],o={type};
+   document.querySelectorAll("[data-f]").forEach(x=>o[x.dataset.f]=x.value.trim());
+   cfg.f.filter(f=>f[2]==="p").forEach(([k])=>o[k]=TMP[k]||old[k]||"");
+   await store.cset(cfg.one?type:type==="ward"?"ward-"+o.no:(id||type+"-"+Date.now()),o);S.edit=null;await reload()}
+  else if(t.id==="imp"){let n=0;const today=ago(0);
+   for(const l of $("#csv").value.split("\n")){const r=l.split(",").map(s=>s.trim());if(r.length<3||!CATS[r[0]]||r[0]==="notice")continue;
+    const e={cat:r[0],name:r[1].slice(0,60),phone:r[2].replace(/\D/g,""),address:r[3]||"",ward:r[4]||"",date:today};
+    if(r[0]==="donor"){e.bloodGroup=GROUPS.includes(r[5])?r[5]:"";e.lastDonated=""}else e.detail=r[5]||"";await store.add(e,"approved");n++}
+   alert(bn(n)+"টি তথ্য যোগ হয়েছে");await reload()}
+ }catch(e){const m=$("#err");if(m)m.textContent="কাজটি হয়নি। আবার চেষ্টা করুন।"}
+});
+document.addEventListener("input",ev=>{
+ if(ev.target.id==="q"){S.q=ev.target.value;$("#res").innerHTML=results()}
+ if(ev.target.id==="gq"){S.q=ev.target.value;S.tab="list";S.cat="";render();const q=$("#q");q.focus();q.setSelectionRange(S.q.length,S.q.length)}
+});
+document.addEventListener("change",async ev=>{const el=ev.target;
+ if(el.id==="type")dx();
+ if(el.id==="ward"){S.ward=el.value;$("#res").innerHTML=results()}
+ if(el.dataset.photo&&el.files[0]){try{const k=el.dataset.photo;TMP[k]=await shrink(el.files[0],+el.dataset.max||400,.72);let pv=el.parentNode.querySelector(".pv");if(!pv){pv=new Image();pv.className="pv";el.after(pv)}pv.src=TMP[k]}catch(e){alert("ছবি পড়া যায়নি। অন্য ছবি দিন।")}}
+});
+document.addEventListener("submit",async ev=>{
+ ev.preventDefault();const v=id=>($("#"+id)?.value||"").trim(),cat=v("type"),phone=v("phone").replace(/[\s-]/g,""),err=m=>$("#err").textContent=m;
+ if(v("name").length<2)return err("নাম লিখুন।");
+ if(cat!=="notice"&&(cat!=="place"||phone)&&!/^01\d{9}$/.test(phone))return err("সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন (01XXXXXXXXX)।");
+ const e={cat,name:v("name").slice(0,80),date:ago(0)};
+ if(cat==="notice")e.body=v("body").slice(0,1000);
+ else{e.phone=phone;e.address=v("address").slice(0,100);e.ward=v("fw");if(TMP.photo)e.photo=TMP.photo;
+  if(cat==="donor"){e.bloodGroup=v("bgp");e.lastDonated=v("ld")}else e.detail=v("des").slice(0,80)}
+ try{await store.add(e,S.admin?"approved":"pending");S.sent=true;TMP={};if(S.admin)S.data=await store.list();render()}catch(x){err("জমা দেওয়া যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।")}
+});
+addEventListener("hashchange",()=>{if(location.hash==="#admin"){S.tab="admin";render()}});
+
+/* ===== বুট ===== */
+try{const c=JSON.parse(localStorage.getItem("kd_cache")||"null");if(c){[S.data,S.content]=c;S.loading=false}}catch(e){}
+if(location.hash==="#admin")S.tab="admin";
+render(true);
+fetch(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LNG}&current=temperature_2m,weather_code`).then(r=>r.json()).then(j=>{const w=j.current.weather_code;S.wx=bn(Math.round(j.current.temperature_2m))+"° সে., "+(w===0?"পরিষ্কার":w<=3?"আংশিক মেঘলা":w<=48?"কুয়াশা":w<=82?"বৃষ্টি":"বজ্রবৃষ্টি");const p=$("#wx");if(p){p.textContent=S.wx;p.hidden=false}}).catch(()=>{});
+reload().finally(()=>setTimeout(()=>{const s=$("#splash");if(s){s.classList.add("out");setTimeout(()=>s.remove(),600)}},500));
+</script>
+</body>
+</html>
